@@ -40,7 +40,7 @@
             // 
             this.comboBox1.BackColor = System.Drawing.SystemColors.InfoText;
             this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Location = new System.Drawing.Point(113, 436);
+            this.comboBox1.Location = new System.Drawing.Point(112, 449);
             this.comboBox1.Margin = new System.Windows.Forms.Padding(8, 6, 8, 6);
             this.comboBox1.Name = "comboBox1";
             this.comboBox1.Size = new System.Drawing.Size(489, 33);
